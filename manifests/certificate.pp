@@ -12,7 +12,7 @@ define acme::certificate (
   String $aws_access_key_id,
   String $aws_secret_access_key,
   String $email,
-  String $key_type = 'ec256',
+  String $key_type = 'EC384',
   String $hostname = $title,
   String $profile = 'shortlived',
 ) {
